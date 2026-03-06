@@ -1,8 +1,6 @@
 import { useState, useEffect, useRef } from 'react'
-import { Bell, Wifi, X, AlertTriangle, Shield, Camera, Car, Users, MapPin, Clock } from 'lucide-react'
+import { Bell, Wifi, AlertTriangle, Shield, Camera, Car, Users, MapPin } from 'lucide-react'
 import { useLocation, useNavigate } from 'react-router-dom'
-import events from '../../data/events.json'
-import incidents from '../../data/incidents.json'
 
 const pageTitles = {
     '/': 'Unified Security Command Centre',
@@ -30,24 +28,11 @@ export default function Topbar() {
     const [time, setTime] = useState(new Date())
     const [showNotifications, setShowNotifications] = useState(false)
     const [readIds, setReadIds] = useState([])
-    const panelRef = useRef(null)
 
     useEffect(() => {
         const interval = setInterval(() => setTime(new Date()), 1000)
         return () => clearInterval(interval)
     }, [])
-
-    useEffect(() => {
-        const handleClickOutside = (e) => {
-            if (panelRef.current && !panelRef.current.contains(e.target)) {
-                setShowNotifications(false)
-            }
-        }
-        if (showNotifications) {
-            document.addEventListener('mousedown', handleClickOutside)
-        }
-        return () => document.removeEventListener('mousedown', handleClickOutside)
-    }, [showNotifications])
 
     const title = pageTitles[location.pathname] || 'Digital Eye'
     const unreadCount = notifications.length - readIds.length
@@ -72,23 +57,23 @@ export default function Topbar() {
     }
 
     return (
-        <header className="topbar">
-            <div className="topbar-left">
-                <h1>{title}</h1>
-            </div>
-            <div className="topbar-right">
-                <div className="threat-badge critical">
-                    <AlertDot />
-                    THREATCON: BRAVO
+        <>
+            <header className="topbar">
+                <div className="topbar-left">
+                    <h1>{title}</h1>
                 </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 6, color: 'var(--accent-green)', fontSize: 12, fontWeight: 600 }}>
-                    <Wifi size={14} />
-                    ONLINE
-                </div>
-                <div className="system-clock">
-                    {time.toLocaleTimeString('en-GB', { hour12: false })}
-                </div>
-                <div style={{ position: 'relative' }} ref={panelRef}>
+                <div className="topbar-right">
+                    <div className="threat-badge critical">
+                        <AlertDot />
+                        THREATCON: BRAVO
+                    </div>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 6, color: 'var(--accent-green)', fontSize: 12, fontWeight: 600 }}>
+                        <Wifi size={14} />
+                        ONLINE
+                    </div>
+                    <div className="system-clock">
+                        {time.toLocaleTimeString('en-GB', { hour12: false })}
+                    </div>
                     <div
                         className="notification-bell"
                         onClick={() => setShowNotifications(!showNotifications)}
@@ -96,101 +81,108 @@ export default function Topbar() {
                         <Bell size={20} />
                         {unreadCount > 0 && <span className="badge-count">{unreadCount}</span>}
                     </div>
-
-                    {showNotifications && (
-                        <div style={{
-                            position: 'fixed',
-                            top: 'var(--topbar-height)',
-                            right: 24,
-                            width: 380,
-                            background: 'var(--bg-secondary)',
-                            border: '1px solid var(--border-subtle)',
-                            borderRadius: 'var(--radius-lg)',
-                            boxShadow: '0 20px 60px rgba(0,0,0,0.5)',
-                            zIndex: 9999,
-                            animation: 'slideUp 0.2s ease',
-                            overflow: 'hidden',
-                        }}>
-                            {/* Header */}
-                            <div style={{
-                                display: 'flex', justifyContent: 'space-between', alignItems: 'center',
-                                padding: '14px 18px', borderBottom: '1px solid var(--border-subtle)',
-                            }}>
-                                <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-                                    <span style={{ fontSize: 14, fontWeight: 700 }}>Notifications</span>
-                                    {unreadCount > 0 && (
-                                        <span style={{
-                                            background: 'var(--accent-red)', color: 'white', fontSize: 10,
-                                            fontWeight: 700, padding: '1px 7px', borderRadius: 10,
-                                        }}>{unreadCount}</span>
-                                    )}
-                                </div>
-                                <button
-                                    onClick={markAllRead}
-                                    style={{
-                                        background: 'none', border: 'none', color: 'var(--accent-cyan)',
-                                        fontSize: 11, fontWeight: 600, cursor: 'pointer', fontFamily: 'Inter, sans-serif',
-                                    }}
-                                >Mark all read</button>
-                            </div>
-
-                            {/* Notification List */}
-                            <div style={{ maxHeight: 400, overflowY: 'auto' }}>
-                                {notifications.map(notif => {
-                                    const isRead = readIds.includes(notif.id)
-                                    return (
-                                        <div
-                                            key={notif.id}
-                                            onClick={() => handleNotifClick(notif)}
-                                            style={{
-                                                display: 'flex', gap: 12, padding: '12px 18px',
-                                                cursor: 'pointer', transition: 'background 0.15s',
-                                                background: isRead ? 'transparent' : 'rgba(0, 229, 255, 0.03)',
-                                                borderBottom: '1px solid var(--border-subtle)',
-                                            }}
-                                            onMouseEnter={e => e.currentTarget.style.background = 'var(--bg-card-hover)'}
-                                            onMouseLeave={e => e.currentTarget.style.background = isRead ? 'transparent' : 'rgba(0, 229, 255, 0.03)'}
-                                        >
-                                            {/* Icon */}
-                                            <div style={{
-                                                width: 32, height: 32, minWidth: 32, borderRadius: 8,
-                                                background: `${getTypeColor(notif.type)}15`,
-                                                color: getTypeColor(notif.type),
-                                                display: 'flex', alignItems: 'center', justifyContent: 'center',
-                                                marginTop: 2,
-                                            }}>
-                                                {notif.icon}
-                                            </div>
-                                            {/* Content */}
-                                            <div style={{ flex: 1, minWidth: 0 }}>
-                                                <div style={{
-                                                    fontSize: 12, fontWeight: isRead ? 500 : 700,
-                                                    color: isRead ? 'var(--text-secondary)' : 'var(--text-primary)',
-                                                    marginBottom: 2,
-                                                }}>{notif.title}</div>
-                                                <div style={{ fontSize: 11, color: 'var(--text-dim)' }}>{notif.desc}</div>
-                                            </div>
-                                            {/* Time + unread dot */}
-                                            <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 6, flexShrink: 0 }}>
-                                                <span style={{ fontSize: 10, color: 'var(--text-dim)', fontFamily: 'JetBrains Mono', whiteSpace: 'nowrap' }}>
-                                                    {notif.time}
-                                                </span>
-                                                {!isRead && (
-                                                    <span style={{
-                                                        width: 7, height: 7, borderRadius: '50%',
-                                                        background: 'var(--accent-cyan)',
-                                                    }} />
-                                                )}
-                                            </div>
-                                        </div>
-                                    )
-                                })}
-                            </div>
-                        </div>
-                    )}
                 </div>
-            </div>
-        </header>
+            </header>
+
+            {/* Notification overlay + panel — rendered OUTSIDE header for proper z-index */}
+            {showNotifications && (
+                <>
+                    <div
+                        style={{
+                            position: 'fixed', inset: 0, zIndex: 9998,
+                            background: 'rgba(0,0,0,0.3)',
+                        }}
+                        onClick={() => setShowNotifications(false)}
+                    />
+                    <div style={{
+                        position: 'fixed',
+                        top: 'var(--topbar-height)',
+                        right: 24,
+                        width: 380,
+                        background: 'var(--bg-secondary)',
+                        border: '1px solid var(--border-subtle)',
+                        borderRadius: 'var(--radius-lg)',
+                        boxShadow: '0 20px 60px rgba(0,0,0,0.5)',
+                        zIndex: 9999,
+                        animation: 'slideUp 0.2s ease',
+                        overflow: 'hidden',
+                    }}>
+                        {/* Header */}
+                        <div style={{
+                            display: 'flex', justifyContent: 'space-between', alignItems: 'center',
+                            padding: '14px 18px', borderBottom: '1px solid var(--border-subtle)',
+                        }}>
+                            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+                                <span style={{ fontSize: 14, fontWeight: 700 }}>Notifications</span>
+                                {unreadCount > 0 && (
+                                    <span style={{
+                                        background: 'var(--accent-red)', color: 'white', fontSize: 10,
+                                        fontWeight: 700, padding: '1px 7px', borderRadius: 10,
+                                    }}>{unreadCount}</span>
+                                )}
+                            </div>
+                            <button
+                                onClick={markAllRead}
+                                style={{
+                                    background: 'none', border: 'none', color: 'var(--accent-cyan)',
+                                    fontSize: 11, fontWeight: 600, cursor: 'pointer', fontFamily: 'Inter, sans-serif',
+                                }}
+                            >Mark all read</button>
+                        </div>
+
+                        {/* Notification List */}
+                        <div style={{ maxHeight: 400, overflowY: 'auto' }}>
+                            {notifications.map(notif => {
+                                const isRead = readIds.includes(notif.id)
+                                return (
+                                    <div
+                                        key={notif.id}
+                                        onClick={() => handleNotifClick(notif)}
+                                        style={{
+                                            display: 'flex', gap: 12, padding: '12px 18px',
+                                            cursor: 'pointer', transition: 'background 0.15s',
+                                            background: isRead ? 'transparent' : 'rgba(0, 229, 255, 0.03)',
+                                            borderBottom: '1px solid var(--border-subtle)',
+                                        }}
+                                        onMouseEnter={e => e.currentTarget.style.background = 'var(--bg-card-hover)'}
+                                        onMouseLeave={e => e.currentTarget.style.background = isRead ? 'transparent' : 'rgba(0, 229, 255, 0.03)'}
+                                    >
+                                        <div style={{
+                                            width: 32, height: 32, minWidth: 32, borderRadius: 8,
+                                            background: `${getTypeColor(notif.type)}15`,
+                                            color: getTypeColor(notif.type),
+                                            display: 'flex', alignItems: 'center', justifyContent: 'center',
+                                            marginTop: 2,
+                                        }}>
+                                            {notif.icon}
+                                        </div>
+                                        <div style={{ flex: 1, minWidth: 0 }}>
+                                            <div style={{
+                                                fontSize: 12, fontWeight: isRead ? 500 : 700,
+                                                color: isRead ? 'var(--text-secondary)' : 'var(--text-primary)',
+                                                marginBottom: 2,
+                                            }}>{notif.title}</div>
+                                            <div style={{ fontSize: 11, color: 'var(--text-dim)' }}>{notif.desc}</div>
+                                        </div>
+                                        <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'flex-end', gap: 6, flexShrink: 0 }}>
+                                            <span style={{ fontSize: 10, color: 'var(--text-dim)', fontFamily: 'JetBrains Mono', whiteSpace: 'nowrap' }}>
+                                                {notif.time}
+                                            </span>
+                                            {!isRead && (
+                                                <span style={{
+                                                    width: 7, height: 7, borderRadius: '50%',
+                                                    background: 'var(--accent-cyan)',
+                                                }} />
+                                            )}
+                                        </div>
+                                    </div>
+                                )
+                            })}
+                        </div>
+                    </div>
+                </>
+            )}
+        </>
     )
 }
 

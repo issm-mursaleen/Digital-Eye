@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { useNavigate } from 'react-router-dom'
 import { AlertTriangle, Shield, Users, Activity, Radio, Eye, Clock, MapPin, Zap } from 'lucide-react'
 import events from '../data/events.json'
 import cameras from '../data/cameras.json'
@@ -6,6 +7,7 @@ import incidents from '../data/incidents.json'
 import guards from '../data/guards.json'
 
 export default function Dashboard() {
+    const navigate = useNavigate()
     const [selectedAlert, setSelectedAlert] = useState(null)
 
     const activeAlerts = events.length
@@ -71,7 +73,7 @@ export default function Dashboard() {
                 <div className="kpi-card">
                     <div className="kpi-icon cyan"><Activity size={22} /></div>
                     <div className="kpi-info">
-                        <h3 style={{ color: 'var(--accent-green)' }}>OPERATIONAL</h3>
+                        <h3 style={{ color: 'var(--accent-green)', fontSize: 16 }}>OPERATIONAL</h3>
                         <p>System Status</p>
                     </div>
                 </div>
@@ -128,7 +130,7 @@ export default function Dashboard() {
                     </div>
                     <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 8 }}>
                         {cameras.slice(0, 4).map(cam => (
-                            <div key={cam.id} className="camera-card" style={{ aspectRatio: '16/10' }}>
+                            <div key={cam.id} className="camera-card" style={{ aspectRatio: '16/10' }} onClick={() => navigate('/surveillance')}>
                                 <video src={cam.video} autoPlay loop muted playsInline style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
                                 <div className="camera-live-badge">LIVE</div>
                                 <div className="camera-overlay">
