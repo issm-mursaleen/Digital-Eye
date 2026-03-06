@@ -121,7 +121,7 @@ export default function Dashboard() {
                 </div>
 
                 {/* Mini Camera Grid */}
-                <div>
+                <div style={{ maxHeight: 'calc(100vh - 230px)', overflowY: 'auto', paddingRight: 4 }}>
                     <div className="section-header">
                         <h3>📹 Priority Feeds</h3>
                         <span className="count">{cameras.filter(c => c.status === 'online').length} online</span>
