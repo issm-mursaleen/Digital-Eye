@@ -1,0 +1,163 @@
+[
+    {
+        "id": "INC-001",
+        "type": "Perimeter Breach",
+        "location": "East Perimeter - Sector B4",
+        "severity": "Critical",
+        "timestamp": "2026-03-06T14:11:00",
+        "status": "Active",
+        "description": "Fence sensors triggered in sector B4. CCTV confirms two unidentified individuals scaling fence. Armed with unknown objects.",
+        "recommendedActions": [
+            "Dispatch Quick Reaction Force",
+            "Notify guard teams",
+            "Lock down nearby gates",
+            "Escalate to command"
+        ],
+        "assignedTeam": null,
+        "assignedTime": null
+    },
+    {
+        "id": "INC-002",
+        "type": "Unauthorized Vehicle Access",
+        "location": "Main Gate Entrance",
+        "severity": "High",
+        "timestamp": "2026-03-06T13:45:00",
+        "status": "Active",
+        "description": "Vehicle with invalid plates gained entry through main gate during shift change. Vehicle proceeded to restricted area.",
+        "recommendedActions": [
+            "Dispatch Quick Reaction Force",
+            "Lock down facility gates",
+            "Notify guard teams"
+        ],
+        "assignedTeam": null,
+        "assignedTime": null
+    },
+    {
+        "id": "INC-003",
+        "type": "Guard Distress Alert",
+        "location": "Warehouse Block C",
+        "severity": "High",
+        "timestamp": "2026-03-06T13:20:00",
+        "status": "Responding",
+        "description": "Guard GRD-003 triggered personal distress beacon from warehouse area. No radio response. Last known position inside warehouse.",
+        "recommendedActions": [
+            "Dispatch Quick Reaction Force",
+            "Notify guard teams",
+            "Escalate to command"
+        ],
+        "assignedTeam": "QRF Alpha",
+        "assignedTime": "2026-03-06T13:22:00"
+    },
+    {
+        "id": "INC-004",
+        "type": "Suspicious Activity",
+        "location": "Parking Area - South",
+        "severity": "Medium",
+        "timestamp": "2026-03-06T12:55:00",
+        "status": "Investigating",
+        "description": "Multiple individuals observed placing objects under vehicles in south parking area. Activity pattern suggests potential sabotage.",
+        "recommendedActions": [
+            "Notify guard teams",
+            "Dispatch Quick Reaction Force",
+            "Lock down facility gates"
+        ],
+        "assignedTeam": "Patrol Team Bravo",
+        "assignedTime": "2026-03-06T13:00:00"
+    },
+    {
+        "id": "INC-005",
+        "type": "Fire Alarm",
+        "location": "Production Block A",
+        "severity": "High",
+        "timestamp": "2026-03-06T12:30:00",
+        "status": "Resolved",
+        "description": "Fire alarm triggered in production block A. Investigation confirmed false alarm caused by welding operations. Area cleared.",
+        "recommendedActions": [
+            "Notify guard teams",
+            "Escalate to command"
+        ],
+        "assignedTeam": "Fire Response Team",
+        "assignedTime": "2026-03-06T12:32:00"
+    },
+    {
+        "id": "INC-006",
+        "type": "Suspicious Package",
+        "location": "Admin Building - Lobby",
+        "severity": "Critical",
+        "timestamp": "2026-03-06T12:00:00",
+        "status": "Resolved",
+        "description": "Unattended package found in admin building lobby. Area evacuated. EOD team cleared package as containing documents.",
+        "recommendedActions": [
+            "Lock down facility gates",
+            "Notify guard teams",
+            "Escalate to command",
+            "Dispatch Quick Reaction Force"
+        ],
+        "assignedTeam": "EOD Team",
+        "assignedTime": "2026-03-06T12:05:00"
+    },
+    {
+        "id": "INC-007",
+        "type": "Drone Intrusion",
+        "location": "Airspace - Overhead",
+        "severity": "Critical",
+        "timestamp": "2026-03-06T11:30:00",
+        "status": "Active",
+        "description": "Unauthorized drone detected hovering over restricted area. Drone equipped with camera. Attempts to jam signal unsuccessful.",
+        "recommendedActions": [
+            "Escalate to command",
+            "Notify guard teams",
+            "Lock down facility gates"
+        ],
+        "assignedTeam": null,
+        "assignedTime": null
+    },
+    {
+        "id": "INC-008",
+        "type": "Access Control Failure",
+        "location": "Restricted Zone D - Gate",
+        "severity": "Medium",
+        "timestamp": "2026-03-06T11:00:00",
+        "status": "Resolved",
+        "description": "Electronic access control system at Zone D gate malfunctioned. Gate remained open for approximately 8 minutes. Manual override activated.",
+        "recommendedActions": [
+            "Notify guard teams",
+            "Lock down facility gates"
+        ],
+        "assignedTeam": "Maintenance Team",
+        "assignedTime": "2026-03-06T11:02:00"
+    },
+    {
+        "id": "INC-009",
+        "type": "Assault on Guard",
+        "location": "Loading Dock",
+        "severity": "Critical",
+        "timestamp": "2026-03-06T10:30:00",
+        "status": "Responding",
+        "description": "Guard GRD-009 reports physical altercation with unidentified delivery driver at loading dock. Guard requesting immediate backup.",
+        "recommendedActions": [
+            "Dispatch Quick Reaction Force",
+            "Notify guard teams",
+            "Escalate to command",
+            "Lock down facility gates"
+        ],
+        "assignedTeam": "QRF Bravo",
+        "assignedTime": "2026-03-06T10:31:00"
+    },
+    {
+        "id": "INC-010",
+        "type": "Power System Compromise",
+        "location": "Utility Building",
+        "severity": "High",
+        "timestamp": "2026-03-06T10:00:00",
+        "status": "Investigating",
+        "description": "Signs of tampering detected on main power distribution panel. Wiring modifications found that could enable remote shutdown. Possible insider threat.",
+        "recommendedActions": [
+            "Notify guard teams",
+            "Escalate to command",
+            "Lock down facility gates"
+        ],
+        "assignedTeam": "Technical Investigation Unit",
+        "assignedTime": "2026-03-06T10:05:00"
+    }
+]

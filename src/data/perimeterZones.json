@@ -1,0 +1,298 @@
+{
+    "facility": {
+        "name": "Digital Eye Protected Compound",
+        "center": [
+            -1.2921,
+            36.8219
+        ],
+        "zoom": 16
+    },
+    "zones": [
+        {
+            "id": "Z1",
+            "name": "Entry Zone A",
+            "type": "gate",
+            "color": "#00ff88",
+            "coords": [
+                [
+                    -1.2905,
+                    36.8200
+                ],
+                [
+                    -1.2905,
+                    36.8215
+                ],
+                [
+                    -1.2910,
+                    36.8215
+                ],
+                [
+                    -1.2910,
+                    36.8200
+                ]
+            ]
+        },
+        {
+            "id": "Z2",
+            "name": "Perimeter Zone B",
+            "type": "perimeter",
+            "color": "#ff4444",
+            "coords": [
+                [
+                    -1.2900,
+                    36.8195
+                ],
+                [
+                    -1.2900,
+                    36.8245
+                ],
+                [
+                    -1.2945,
+                    36.8245
+                ],
+                [
+                    -1.2945,
+                    36.8195
+                ]
+            ]
+        },
+        {
+            "id": "Z3",
+            "name": "Industrial Zone",
+            "type": "restricted",
+            "color": "#ffaa00",
+            "coords": [
+                [
+                    -1.2920,
+                    36.8220
+                ],
+                [
+                    -1.2920,
+                    36.8235
+                ],
+                [
+                    -1.2930,
+                    36.8235
+                ],
+                [
+                    -1.2930,
+                    36.8220
+                ]
+            ]
+        },
+        {
+            "id": "Z4",
+            "name": "Vehicle Zone",
+            "type": "parking",
+            "color": "#4488ff",
+            "coords": [
+                [
+                    -1.2935,
+                    36.8205
+                ],
+                [
+                    -1.2935,
+                    36.8218
+                ],
+                [
+                    -1.2942,
+                    36.8218
+                ],
+                [
+                    -1.2942,
+                    36.8205
+                ]
+            ]
+        },
+        {
+            "id": "Z5",
+            "name": "Admin Zone",
+            "type": "building",
+            "color": "#8844ff",
+            "coords": [
+                [
+                    -1.2912,
+                    36.8218
+                ],
+                [
+                    -1.2912,
+                    36.8228
+                ],
+                [
+                    -1.2918,
+                    36.8228
+                ],
+                [
+                    -1.2918,
+                    36.8218
+                ]
+            ]
+        },
+        {
+            "id": "Z6",
+            "name": "Restricted Zone D",
+            "type": "restricted",
+            "color": "#ff0044",
+            "coords": [
+                [
+                    -1.2925,
+                    36.8200
+                ],
+                [
+                    -1.2925,
+                    36.8212
+                ],
+                [
+                    -1.2932,
+                    36.8212
+                ],
+                [
+                    -1.2932,
+                    36.8200
+                ]
+            ]
+        }
+    ],
+    "guardPosts": [
+        {
+            "id": "GP1",
+            "name": "Main Gate Post",
+            "position": [
+                -1.2907,
+                36.8207
+            ],
+            "guards": 2
+        },
+        {
+            "id": "GP2",
+            "name": "East Perimeter Post",
+            "position": [
+                -1.2920,
+                36.8243
+            ],
+            "guards": 1
+        },
+        {
+            "id": "GP3",
+            "name": "VIP Gate Post",
+            "position": [
+                -1.2905,
+                36.8230
+            ],
+            "guards": 2
+        },
+        {
+            "id": "GP4",
+            "name": "South Gate Post",
+            "position": [
+                -1.2943,
+                36.8220
+            ],
+            "guards": 1
+        },
+        {
+            "id": "GP5",
+            "name": "Warehouse Checkpoint",
+            "position": [
+                -1.2928,
+                36.8228
+            ],
+            "guards": 1
+        }
+    ],
+    "gates": [
+        {
+            "id": "G1",
+            "name": "Main Entry Gate",
+            "position": [
+                -1.2907,
+                36.8207
+            ],
+            "status": "open"
+        },
+        {
+            "id": "G2",
+            "name": "VIP Gate",
+            "position": [
+                -1.2905,
+                36.8230
+            ],
+            "status": "open"
+        },
+        {
+            "id": "G3",
+            "name": "Emergency Exit",
+            "position": [
+                -1.2943,
+                36.8220
+            ],
+            "status": "closed"
+        },
+        {
+            "id": "G4",
+            "name": "Loading Dock Gate",
+            "position": [
+                -1.2935,
+                36.8235
+            ],
+            "status": "open"
+        }
+    ],
+    "events": [
+        {
+            "id": "PE1",
+            "type": "Person Detected",
+            "description": "Unidentified person detected near restricted perimeter fence line at sector B-4.",
+            "position": [
+                -1.2938,
+                36.8242
+            ],
+            "riskScore": 85,
+            "suggestedResponse": "Dispatch nearest guard patrol to investigate. Activate floodlights in sector B-4."
+        },
+        {
+            "id": "PE2",
+            "type": "Unknown Vehicle",
+            "description": "Unregistered vehicle detected inside compound near loading dock area.",
+            "position": [
+                -1.2933,
+                36.8233
+            ],
+            "riskScore": 72,
+            "suggestedResponse": "Send parking patrol to verify vehicle registration. Check with logistics team."
+        },
+        {
+            "id": "PE3",
+            "type": "Suspicious Group",
+            "description": "Group of 4 individuals moving along eastern fence perimeter. Unusual movement pattern detected.",
+            "position": [
+                -1.2915,
+                36.8243
+            ],
+            "riskScore": 90,
+            "suggestedResponse": "Deploy QRF to eastern perimeter. Activate all east-facing cameras. Alert command."
+        },
+        {
+            "id": "PE4",
+            "type": "Unauthorized Access",
+            "description": "Access attempt detected at restricted zone D gate. Card swipe rejected. Individual persisting.",
+            "position": [
+                -1.2927,
+                36.8202
+            ],
+            "riskScore": 95,
+            "suggestedResponse": "Lock down Zone D immediately. Dispatch armed response. Activate alarms."
+        },
+        {
+            "id": "PE5",
+            "type": "Fence Vibration",
+            "description": "Vibration sensors triggered along southern fence boundary. Pattern consistent with climbing attempt.",
+            "position": [
+                -1.2944,
+                36.8210
+            ],
+            "riskScore": 78,
+            "suggestedResponse": "Send patrol to south perimeter. Check camera feeds for visual confirmation."
+        }
+    ]
+}

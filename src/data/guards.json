@@ -1,0 +1,442 @@
+[
+    {
+        "id": "GRD-001",
+        "name": "Ahmed Al-Rashid",
+        "post": "Main Gate",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:20:00",
+        "riskScore": 12,
+        "experience": "8 years",
+        "certifications": [
+            "Advanced Combat Training",
+            "First Aid Level 3",
+            "Firearms Certified"
+        ],
+        "recentIncidents": 0,
+        "bio": "Senior security operative with extensive experience in perimeter protection and VIP security. Previously served in military police unit."
+    },
+    {
+        "id": "GRD-002",
+        "name": "David Mutua",
+        "post": "East Perimeter",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:15:00",
+        "riskScore": 8,
+        "experience": "5 years",
+        "certifications": [
+            "Perimeter Security",
+            "Surveillance Operations",
+            "First Aid Level 2"
+        ],
+        "recentIncidents": 0,
+        "bio": "Experienced patrol guard specializing in perimeter and fence line security operations."
+    },
+    {
+        "id": "GRD-003",
+        "name": "James Okoye",
+        "post": "Warehouse Block C",
+        "status": "Alert",
+        "lastActivity": "2026-03-06T13:50:00",
+        "riskScore": 45,
+        "experience": "3 years",
+        "certifications": [
+            "Basic Security Training",
+            "Fire Safety"
+        ],
+        "recentIncidents": 2,
+        "bio": "Industrial zone security guard. Recently flagged for two minor patrol deviations."
+    },
+    {
+        "id": "GRD-004",
+        "name": "Sarah Kimathi",
+        "post": "Admin Building",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:10:00",
+        "riskScore": 5,
+        "experience": "6 years",
+        "certifications": [
+            "Access Control Specialist",
+            "CCTV Operations",
+            "First Aid Level 2"
+        ],
+        "recentIncidents": 0,
+        "bio": "Access control specialist managing admin building entry points and visitor processing."
+    },
+    {
+        "id": "GRD-005",
+        "name": "Mohammed Farah",
+        "post": "VIP Gate",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:22:00",
+        "riskScore": 6,
+        "experience": "10 years",
+        "certifications": [
+            "VIP Protection",
+            "Close Protection Officer",
+            "Defensive Driving",
+            "Firearms Certified"
+        ],
+        "recentIncidents": 0,
+        "bio": "Highly experienced VIP protection specialist with diplomatic security background."
+    },
+    {
+        "id": "GRD-006",
+        "name": "Peter Wanjiku",
+        "post": "Parking Area",
+        "status": "Off Duty",
+        "lastActivity": "2026-03-06T08:00:00",
+        "riskScore": 15,
+        "experience": "2 years",
+        "certifications": [
+            "Basic Security Training",
+            "Traffic Management"
+        ],
+        "recentIncidents": 1,
+        "bio": "Junior security guard assigned to vehicle inspection and parking area patrols."
+    },
+    {
+        "id": "GRD-007",
+        "name": "Hassan Ibrahim",
+        "post": "Restricted Zone D",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:18:00",
+        "riskScore": 10,
+        "experience": "7 years",
+        "certifications": [
+            "Restricted Area Operations",
+            "Hazmat Awareness",
+            "Firearms Certified"
+        ],
+        "recentIncidents": 0,
+        "bio": "Specialized in restricted zone security with hazardous materials handling clearance."
+    },
+    {
+        "id": "GRD-008",
+        "name": "Grace Adebayo",
+        "post": "Production Block A",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:05:00",
+        "riskScore": 18,
+        "experience": "4 years",
+        "certifications": [
+            "Industrial Security",
+            "Fire Safety",
+            "First Aid Level 1"
+        ],
+        "recentIncidents": 1,
+        "bio": "Production facility guard with experience in industrial safety and emergency response."
+    },
+    {
+        "id": "GRD-009",
+        "name": "Ali Mahmoud",
+        "post": "Loading Dock",
+        "status": "Alert",
+        "lastActivity": "2026-03-06T12:30:00",
+        "riskScore": 62,
+        "experience": "1 year",
+        "certifications": [
+            "Basic Security Training"
+        ],
+        "recentIncidents": 3,
+        "bio": "New recruit. Under performance review for multiple discipline infractions including post abandonment."
+    },
+    {
+        "id": "GRD-010",
+        "name": "Emmanuel Kiptoo",
+        "post": "Emergency Exit",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:12:00",
+        "riskScore": 9,
+        "experience": "5 years",
+        "certifications": [
+            "Emergency Response",
+            "Evacuation Procedures",
+            "First Aid Level 3"
+        ],
+        "recentIncidents": 0,
+        "bio": "Emergency response trained guard managing south emergency exit and evacuation routes."
+    },
+    {
+        "id": "GRD-011",
+        "name": "Yusuf Abdi",
+        "post": "Main Gate",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:21:00",
+        "riskScore": 7,
+        "experience": "6 years",
+        "certifications": [
+            "Gate Operations",
+            "Visitor Management",
+            "First Aid Level 2"
+        ],
+        "recentIncidents": 0,
+        "bio": "Experienced gate operations specialist. Handles visitor processing and vehicle screening."
+    },
+    {
+        "id": "GRD-012",
+        "name": "Rebecca Njeri",
+        "post": "Control Room",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:25:00",
+        "riskScore": 3,
+        "experience": "8 years",
+        "certifications": [
+            "CCTV Operations Advanced",
+            "Incident Command",
+            "Communications Certified"
+        ],
+        "recentIncidents": 0,
+        "bio": "Senior control room operator managing surveillance feeds and incident coordination."
+    },
+    {
+        "id": "GRD-013",
+        "name": "Daniel Otieno",
+        "post": "East Perimeter",
+        "status": "Off Duty",
+        "lastActivity": "2026-03-06T06:00:00",
+        "riskScore": 20,
+        "experience": "3 years",
+        "certifications": [
+            "Patrol Operations",
+            "K9 Handling"
+        ],
+        "recentIncidents": 1,
+        "bio": "Patrol guard with K9 handling certification. Currently on rest rotation."
+    },
+    {
+        "id": "GRD-014",
+        "name": "Amina Sheikh",
+        "post": "VIP Gate",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:19:00",
+        "riskScore": 4,
+        "experience": "9 years",
+        "certifications": [
+            "Diplomatic Security",
+            "Language: Arabic/French",
+            "Close Protection"
+        ],
+        "recentIncidents": 0,
+        "bio": "Multilingual diplomatic security specialist providing VIP gate management support."
+    },
+    {
+        "id": "GRD-015",
+        "name": "Brian Kamau",
+        "post": "Warehouse Block C",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:08:00",
+        "riskScore": 11,
+        "experience": "4 years",
+        "certifications": [
+            "Industrial Security",
+            "Forklift Safety",
+            "First Aid Level 1"
+        ],
+        "recentIncidents": 0,
+        "bio": "Warehouse security guard with forklift operations safety awareness training."
+    },
+    {
+        "id": "GRD-016",
+        "name": "Fatma Hassan",
+        "post": "Admin Building",
+        "status": "Alert",
+        "lastActivity": "2026-03-06T11:40:00",
+        "riskScore": 55,
+        "experience": "2 years",
+        "certifications": [
+            "Basic Security Training",
+            "Access Control"
+        ],
+        "recentIncidents": 2,
+        "bio": "Admin building guard. Under review for unauthorized post departure and late reporting."
+    },
+    {
+        "id": "GRD-017",
+        "name": "John Ndung'u",
+        "post": "Restricted Zone D",
+        "status": "Off Duty",
+        "lastActivity": "2026-03-06T06:00:00",
+        "riskScore": 8,
+        "experience": "6 years",
+        "certifications": [
+            "Restricted Area Operations",
+            "Firearms Certified",
+            "First Aid Level 2"
+        ],
+        "recentIncidents": 0,
+        "bio": "Night shift restricted zone guard. Excellent performance record with zero incidents."
+    },
+    {
+        "id": "GRD-018",
+        "name": "Miriam Achieng",
+        "post": "Production Block A",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:16:00",
+        "riskScore": 14,
+        "experience": "3 years",
+        "certifications": [
+            "Industrial Security",
+            "Chemical Safety",
+            "Fire Safety"
+        ],
+        "recentIncidents": 1,
+        "bio": "Chemical safety certified guard for production facility perimeter monitoring."
+    },
+    {
+        "id": "GRD-019",
+        "name": "Omar Juma",
+        "post": "Main Gate",
+        "status": "Off Duty",
+        "lastActivity": "2026-03-06T06:00:00",
+        "riskScore": 22,
+        "experience": "2 years",
+        "certifications": [
+            "Basic Security Training",
+            "Gate Operations"
+        ],
+        "recentIncidents": 1,
+        "bio": "Night shift gate guard. Received one warning for delayed gate closing procedure."
+    },
+    {
+        "id": "GRD-020",
+        "name": "Catherine Wambui",
+        "post": "Parking Area",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:14:00",
+        "riskScore": 7,
+        "experience": "5 years",
+        "certifications": [
+            "Traffic Management",
+            "Vehicle Inspection",
+            "First Aid Level 1"
+        ],
+        "recentIncidents": 0,
+        "bio": "Vehicle inspection specialist managing parking area security and vehicle screening."
+    },
+    {
+        "id": "GRD-021",
+        "name": "Rashid Mohammed",
+        "post": "Loading Dock",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:11:00",
+        "riskScore": 13,
+        "experience": "4 years",
+        "certifications": [
+            "Logistics Security",
+            "Heavy Vehicle Operations",
+            "Fire Safety"
+        ],
+        "recentIncidents": 0,
+        "bio": "Loading dock security managing cargo inspection and delivery vehicle processing."
+    },
+    {
+        "id": "GRD-022",
+        "name": "Lucy Mwende",
+        "post": "Control Room",
+        "status": "Off Duty",
+        "lastActivity": "2026-03-06T07:00:00",
+        "riskScore": 5,
+        "experience": "7 years",
+        "certifications": [
+            "CCTV Advanced",
+            "Alarm Systems",
+            "Incident Reporting"
+        ],
+        "recentIncidents": 0,
+        "bio": "Night shift control room operator with advanced CCTV and alarm management skills."
+    },
+    {
+        "id": "GRD-023",
+        "name": "Joseph Kibet",
+        "post": "Emergency Exit",
+        "status": "Off Duty",
+        "lastActivity": "2026-03-06T06:00:00",
+        "riskScore": 10,
+        "experience": "3 years",
+        "certifications": [
+            "Emergency Response",
+            "First Aid Level 2",
+            "Fire Safety"
+        ],
+        "recentIncidents": 0,
+        "bio": "Night shift emergency exit guard with fire response training."
+    },
+    {
+        "id": "GRD-024",
+        "name": "Aisha Bakari",
+        "post": "East Perimeter",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:17:00",
+        "riskScore": 6,
+        "experience": "5 years",
+        "certifications": [
+            "Perimeter Security",
+            "Night Operations",
+            "Surveillance Equipment"
+        ],
+        "recentIncidents": 0,
+        "bio": "Night vision equipment trained patrol guard for east perimeter sector."
+    },
+    {
+        "id": "GRD-025",
+        "name": "Michael Odhiambo",
+        "post": "Warehouse Block C",
+        "status": "Alert",
+        "lastActivity": "2026-03-06T10:00:00",
+        "riskScore": 48,
+        "experience": "1 year",
+        "certifications": [
+            "Basic Security Training"
+        ],
+        "recentIncidents": 2,
+        "bio": "Junior warehouse guard. Under performance monitoring for sleeping on duty incidents."
+    },
+    {
+        "id": "GRD-026",
+        "name": "Halima Abdirahman",
+        "post": "VIP Gate",
+        "status": "Off Duty",
+        "lastActivity": "2026-03-06T06:00:00",
+        "riskScore": 4,
+        "experience": "8 years",
+        "certifications": [
+            "VIP Protection",
+            "Diplomatic Protocol",
+            "Language: Somali/Arabic"
+        ],
+        "recentIncidents": 0,
+        "bio": "Senior VIP gate specialist with extensive diplomatic security clearance."
+    },
+    {
+        "id": "GRD-027",
+        "name": "Stephen Maina",
+        "post": "Production Block A",
+        "status": "Off Duty",
+        "lastActivity": "2026-03-06T06:00:00",
+        "riskScore": 9,
+        "experience": "4 years",
+        "certifications": [
+            "Industrial Safety",
+            "Equipment Handling",
+            "First Aid Level 1"
+        ],
+        "recentIncidents": 0,
+        "bio": "Night shift production facility guard with a clean record."
+    },
+    {
+        "id": "GRD-028",
+        "name": "Zainab Omar",
+        "post": "Admin Building",
+        "status": "On Duty",
+        "lastActivity": "2026-03-06T14:24:00",
+        "riskScore": 5,
+        "experience": "6 years",
+        "certifications": [
+            "Access Control",
+            "Digital Systems",
+            "Communications"
+        ],
+        "recentIncidents": 0,
+        "bio": "Digital security systems operator managing admin building electronic access control."
+    }
+]

@@ -1,0 +1,302 @@
+[
+    {
+        "id": "THR-001",
+        "classification": "Civil Unrest",
+        "location": "2km North of Embassy Perimeter",
+        "riskLevel": "Critical",
+        "timestamp": "2026-03-06T14:00:00",
+        "description": "Large-scale civil unrest reported near embassy district. Approximately 500 protesters moving towards diplomatic quarter. Tear gas deployed by local police.",
+        "suggestedPosture": "Elevate to THREATCON CHARLIE. Recall all non-essential personnel. Activate emergency protocols.",
+        "source": "Local Intelligence Network"
+    },
+    {
+        "id": "THR-002",
+        "classification": "Road Closure",
+        "location": "Main Highway A2 - Embassy Access Route",
+        "riskLevel": "Medium",
+        "timestamp": "2026-03-06T13:45:00",
+        "description": "Major road closure affecting primary VIP convoy routes. Alternative routes may be compromised. Expected to last 4-6 hours.",
+        "suggestedPosture": "Notify convoy teams. Activate alternate route plans. Increase mobile patrol coverage.",
+        "source": "Traffic Intelligence Feed"
+    },
+    {
+        "id": "THR-003",
+        "classification": "Kidnapping Risk",
+        "location": "Sector 7 - Industrial District",
+        "riskLevel": "High",
+        "timestamp": "2026-03-06T13:30:00",
+        "description": "Increased kidnapping risk reported in nearby industrial sector. Two incidents in last 48 hours targeting foreign nationals.",
+        "suggestedPosture": "Issue travel advisories to all personnel. Require escort for movements outside compound. Brief all guards.",
+        "source": "Regional Security Advisory"
+    },
+    {
+        "id": "THR-004",
+        "classification": "Traffic Disruption",
+        "location": "City Centre - 5km radius",
+        "riskLevel": "Low",
+        "timestamp": "2026-03-06T13:15:00",
+        "description": "Major sporting event causing significant traffic disruption. Expected 50,000 attendees. Stadium 3km from facility.",
+        "suggestedPosture": "Adjust shift change timings. Advise staff to plan alternative commute routes.",
+        "source": "Public Events Monitor"
+    },
+    {
+        "id": "THR-005",
+        "classification": "Flood Risk",
+        "location": "Southern Access Road",
+        "riskLevel": "High",
+        "timestamp": "2026-03-06T13:00:00",
+        "description": "Heavy rainfall warning issued. Southern access road historically floods during heavy rain. May impact emergency evacuation routes.",
+        "suggestedPosture": "Prepare sandbag barriers. Brief emergency response teams. Pre-position vehicles on high ground.",
+        "source": "Weather Intelligence Service"
+    },
+    {
+        "id": "THR-006",
+        "classification": "Drone Activity",
+        "location": "Airspace above facility",
+        "riskLevel": "Critical",
+        "timestamp": "2026-03-06T12:45:00",
+        "description": "Unauthorized drone detected conducting reconnaissance patterns over facility airspace. Second occurrence this week.",
+        "suggestedPosture": "Activate counter-drone systems. Report to aviation authority. Increase air surveillance monitoring.",
+        "source": "Airspace Monitoring System"
+    },
+    {
+        "id": "THR-007",
+        "classification": "Cyber Threat",
+        "location": "Internal Network",
+        "riskLevel": "High",
+        "timestamp": "2026-03-06T12:30:00",
+        "description": "Increased phishing attempts targeting facility staff email accounts. Pattern consistent with state-sponsored APT group.",
+        "suggestedPosture": "Issue immediate cyber awareness alert. Review access credentials. Activate enhanced monitoring on critical systems.",
+        "source": "Cyber Threat Intelligence"
+    },
+    {
+        "id": "THR-008",
+        "classification": "Vehicle-Borne Threat",
+        "location": "Western Approach Road",
+        "riskLevel": "Critical",
+        "timestamp": "2026-03-06T12:15:00",
+        "description": "Intelligence report indicates potential vehicle-borne improvised explosive device threat. Target may include diplomatic facilities.",
+        "suggestedPosture": "Increase checkpoint screening. Deploy vehicle barriers. Brief all gate guards on procedures.",
+        "source": "Counter-Terrorism Unit"
+    },
+    {
+        "id": "THR-009",
+        "classification": "Landslide Risk",
+        "location": "Eastern Hillside Access",
+        "riskLevel": "Medium",
+        "timestamp": "2026-03-06T12:00:00",
+        "description": "Geological survey indicates increased landslide risk on eastern hillside following recent rains. Access road may be affected.",
+        "suggestedPosture": "Avoid eastern access route. Station warning signs. Monitor with perimeter cameras.",
+        "source": "Geological Survey Service"
+    },
+    {
+        "id": "THR-010",
+        "classification": "Political Instability",
+        "location": "National Level",
+        "riskLevel": "High",
+        "timestamp": "2026-03-06T11:45:00",
+        "description": "Political tensions rising following disputed election results. Opposition calls for nationwide demonstrations starting tomorrow.",
+        "suggestedPosture": "Review contingency evacuation plans. Stock emergency supplies. Coordinate with embassy security attaché.",
+        "source": "Political Analysis Unit"
+    },
+    {
+        "id": "THR-011",
+        "classification": "Criminal Activity",
+        "location": "300m South of Compound",
+        "riskLevel": "Medium",
+        "timestamp": "2026-03-06T11:30:00",
+        "description": "Armed robbery reported at commercial establishment 300 meters south. Suspects fled towards forested area near compound perimeter.",
+        "suggestedPosture": "Alert perimeter guards. Increase surveillance on southern cameras. Coordinate with local police.",
+        "source": "Local Security Network"
+    },
+    {
+        "id": "THR-012",
+        "classification": "Medical Emergency",
+        "location": "Regional",
+        "riskLevel": "Medium",
+        "timestamp": "2026-03-06T11:15:00",
+        "description": "Disease outbreak reported in nearby district. Local hospitals approaching capacity. May affect staff health and availability.",
+        "suggestedPosture": "Issue health advisory. Ensure medical supplies stocked. Activate health screening at entry points.",
+        "source": "Health Intelligence Service"
+    },
+    {
+        "id": "THR-013",
+        "classification": "Power Infrastructure",
+        "location": "National Grid - Regional Sector",
+        "riskLevel": "Low",
+        "timestamp": "2026-03-06T11:00:00",
+        "description": "Planned power maintenance affecting regional sector. Expected 8-hour blackout. Backup generator fuel levels need verification.",
+        "suggestedPosture": "Verify generator fuel levels. Test backup power systems. Ensure UPS batteries charged.",
+        "source": "Infrastructure Monitor"
+    },
+    {
+        "id": "THR-014",
+        "classification": "Insider Threat",
+        "location": "Internal",
+        "riskLevel": "High",
+        "timestamp": "2026-03-06T10:45:00",
+        "description": "Background check flagged a recently hired contractor with connections to known extremist groups. Currently has facility access.",
+        "suggestedPosture": "Revoke access immediately. Notify security team. Review all areas accessed by individual.",
+        "source": "Personnel Security Division"
+    },
+    {
+        "id": "THR-015",
+        "classification": "Suspicious Surveillance",
+        "location": "North Gate Vicinity",
+        "riskLevel": "High",
+        "timestamp": "2026-03-06T10:30:00",
+        "description": "Unknown individuals observed conducting counter-surveillance activities near north gate. Using cameras and notepad. Third observation this week.",
+        "suggestedPosture": "Document individuals. Alert roving patrols. Share intelligence with local law enforcement.",
+        "source": "Guard Observation Report"
+    },
+    {
+        "id": "THR-016",
+        "classification": "Explosive Device",
+        "location": "Mail Room",
+        "riskLevel": "Critical",
+        "timestamp": "2026-03-06T10:15:00",
+        "description": "Suspicious package received via mail. X-ray screening shows unusual dense objects and wiring. Package origin cannot be verified.",
+        "suggestedPosture": "Evacuate mail room and adjacent areas. Call EOD team. Establish 100m cordon.",
+        "source": "Mail Screening Unit"
+    },
+    {
+        "id": "THR-017",
+        "classification": "Maritime Threat",
+        "location": "Coastal Port - 15km East",
+        "riskLevel": "Low",
+        "timestamp": "2026-03-06T10:00:00",
+        "description": "Unusual vessel activity reported at nearby port. Multiple unregistered boats observed. May indicate smuggling operations.",
+        "suggestedPosture": "Monitor situation. Share intelligence with maritime security. No immediate action required.",
+        "source": "Maritime Intelligence"
+    },
+    {
+        "id": "THR-018",
+        "classification": "Social Media Threat",
+        "location": "Online",
+        "riskLevel": "Medium",
+        "timestamp": "2026-03-06T09:45:00",
+        "description": "Social media posts threatening attacks on foreign installations circulating on encrypted platforms. No specific target identified.",
+        "suggestedPosture": "Increase general vigilance. Brief all security personnel. Monitor social media feeds.",
+        "source": "Open Source Intelligence"
+    },
+    {
+        "id": "THR-019",
+        "classification": "Environmental Hazard",
+        "location": "Industrial Zone - 2km West",
+        "riskLevel": "Medium",
+        "timestamp": "2026-03-06T09:30:00",
+        "description": "Chemical spill reported at nearby industrial plant. Wind direction may carry contaminants towards facility. Emergency services responding.",
+        "suggestedPosture": "Activate air quality monitoring. Prepare for potential shelter-in-place. Close external ventilation.",
+        "source": "Environmental Monitoring"
+    },
+    {
+        "id": "THR-020",
+        "classification": "Armed Conflict",
+        "location": "Northern Province - 50km",
+        "riskLevel": "High",
+        "timestamp": "2026-03-06T09:15:00",
+        "description": "Armed clashes between military and insurgent groups in northern province. Displaced populations moving south towards urban areas.",
+        "suggestedPosture": "Monitor displacement routes. Prepare for potential crowd pressure. Review evacuation procedures.",
+        "source": "Military Intelligence Liaison"
+    },
+    {
+        "id": "THR-021",
+        "classification": "VIP Movement",
+        "location": "Capital District",
+        "riskLevel": "Low",
+        "timestamp": "2026-03-06T09:00:00",
+        "description": "High-profile diplomatic visit scheduled for tomorrow. Enhanced security measures may affect road access and local police availability.",
+        "suggestedPosture": "Coordinate with diplomatic security. Plan for road closures. Adjust patrol schedules.",
+        "source": "Diplomatic Intelligence"
+    },
+    {
+        "id": "THR-022",
+        "classification": "Protest Activity",
+        "location": "Embassy Road - 500m North",
+        "riskLevel": "High",
+        "timestamp": "2026-03-06T08:45:00",
+        "description": "Planned protest at nearby embassy scheduled for 15:00 today. Expected 2,000-3,000 participants. Route passes within 500m of facility.",
+        "suggestedPosture": "Reinforce north gate. Brief all guards on crowd control procedures. Prepare tear gas countermeasures.",
+        "source": "Public Order Intelligence"
+    },
+    {
+        "id": "THR-023",
+        "classification": "Supply Chain",
+        "location": "Regional",
+        "riskLevel": "Low",
+        "timestamp": "2026-03-06T08:30:00",
+        "description": "Fuel supply disruptions reported due to port workers strike. May affect generator fuel and vehicle operations within 48 hours.",
+        "suggestedPosture": "Audit current fuel reserves. Identify alternative suppliers. Prioritize essential vehicle movements.",
+        "source": "Supply Chain Monitor"
+    },
+    {
+        "id": "THR-024",
+        "classification": "Militia Activity",
+        "location": "Rural Outskirts - 20km South",
+        "riskLevel": "High",
+        "timestamp": "2026-03-06T08:15:00",
+        "description": "Armed militia group reportedly established checkpoints on southern access routes. Reports of extortion and vehicle seizures.",
+        "suggestedPosture": "Avoid southern routes. Brief all drivers. Coordinate with military for escort arrangements.",
+        "source": "Security Forces Liaison"
+    },
+    {
+        "id": "THR-025",
+        "classification": "Fire Risk",
+        "location": "Adjacent Commercial Zone",
+        "riskLevel": "Medium",
+        "timestamp": "2026-03-06T08:00:00",
+        "description": "Large fire reported in commercial building adjacent to compound. Wind direction favorable but may shift. Fire services responding.",
+        "suggestedPosture": "Activate fire watch on western perimeter. Prepare fire response equipment. Monitor wind direction.",
+        "source": "Emergency Services Feed"
+    },
+    {
+        "id": "THR-026",
+        "classification": "Terrorism",
+        "location": "Regional",
+        "riskLevel": "Critical",
+        "timestamp": "2026-03-06T07:45:00",
+        "description": "Credible intelligence indicates terror cell planning attack on critical infrastructure in region. Timeframe: next 72 hours.",
+        "suggestedPosture": "Elevate to maximum alert. Implement full security measures. Coordinate with national security agencies.",
+        "source": "Counter-Terrorism Intelligence"
+    },
+    {
+        "id": "THR-027",
+        "classification": "Communications Disruption",
+        "location": "National Level",
+        "riskLevel": "Medium",
+        "timestamp": "2026-03-06T07:30:00",
+        "description": "Reports of mobile network disruptions in multiple areas. May indicate jamming operations or infrastructure sabotage.",
+        "suggestedPosture": "Test satellite communications backup. Ensure radio equipment operational. Brief team on comm procedures.",
+        "source": "Communications Intelligence"
+    },
+    {
+        "id": "THR-028",
+        "classification": "Criminal Gang",
+        "location": "Eastern Suburbs - 3km",
+        "riskLevel": "Medium",
+        "timestamp": "2026-03-06T07:15:00",
+        "description": "Local gang activity escalating in eastern suburbs. Multiple carjackings reported. Staff residential area potentially affected.",
+        "suggestedPosture": "Issue travel warning for eastern routes. Recommend staff use escort services. Alert local police.",
+        "source": "Criminal Intelligence Unit"
+    },
+    {
+        "id": "THR-029",
+        "classification": "Airport Disruption",
+        "location": "International Airport",
+        "riskLevel": "Low",
+        "timestamp": "2026-03-06T07:00:00",
+        "description": "Airport operations disrupted due to runway maintenance. Evacuation flights may be delayed. Alternative airport 180km away.",
+        "suggestedPosture": "Update evacuation plans with alternative airport. Ensure ground transport available. Brief relevant personnel.",
+        "source": "Aviation Intelligence"
+    },
+    {
+        "id": "THR-030",
+        "classification": "Espionage",
+        "location": "Internal",
+        "riskLevel": "High",
+        "timestamp": "2026-03-06T06:45:00",
+        "description": "Counter-intelligence reports indicate foreign intelligence service may have recruited informant within facility. Investigation underway.",
+        "suggestedPosture": "Restrict access to sensitive areas. Implement enhanced document controls. Cooperate with CI investigation.",
+        "source": "Counter-Intelligence Division"
+    }
+]

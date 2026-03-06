@@ -1,0 +1,1436 @@
+[
+    {
+        "id": "VEH-001",
+        "plate": "KDG 234A",
+        "driver": "John Mwangi",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T06:15:00",
+        "exitTime": "2026-03-06T14:30:00",
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking",
+            "Admin Block",
+            "Staff Parking",
+            "Exit Gate"
+        ]
+    },
+    {
+        "id": "VEH-002",
+        "plate": "KCB 892F",
+        "driver": "Alice Moraa",
+        "type": "SUV",
+        "entryTime": "2026-03-06T06:30:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking",
+            "Production Block"
+        ]
+    },
+    {
+        "id": "VEH-003",
+        "plate": "KDA 112C",
+        "driver": "Unknown",
+        "type": "Van",
+        "entryTime": "2026-03-06T07:00:00",
+        "exitTime": null,
+        "authorization": "Unauthorized",
+        "purpose": "Unknown",
+        "movement": [
+            "Side Entry",
+            "Parking Lot"
+        ]
+    },
+    {
+        "id": "VEH-004",
+        "plate": "KBZ 445D",
+        "driver": "Peter Ndungu",
+        "type": "Truck",
+        "entryTime": "2026-03-06T07:15:00",
+        "exitTime": "2026-03-06T09:45:00",
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock",
+            "Warehouse C",
+            "Loading Dock",
+            "Exit Gate"
+        ]
+    },
+    {
+        "id": "VEH-005",
+        "plate": "KCC 789E",
+        "driver": "Mary Wanjiru",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T07:30:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "VIP Gate",
+            "Visitor Parking",
+            "Admin Block"
+        ]
+    },
+    {
+        "id": "VEH-006",
+        "plate": "KDH 001G",
+        "driver": "Ahmed Said",
+        "type": "Pickup",
+        "entryTime": "2026-03-06T07:45:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Contractor",
+        "movement": [
+            "Entry Gate",
+            "Contractor Bay",
+            "Production Block"
+        ]
+    },
+    {
+        "id": "VEH-007",
+        "plate": "KAA 555H",
+        "driver": "Unknown",
+        "type": "Motorcycle",
+        "entryTime": "2026-03-06T08:00:00",
+        "exitTime": "2026-03-06T08:15:00",
+        "authorization": "Unauthorized",
+        "purpose": "Suspicious",
+        "movement": [
+            "Perimeter Road"
+        ]
+    },
+    {
+        "id": "VEH-008",
+        "plate": "KDF 333J",
+        "driver": "James Kariuki",
+        "type": "Bus",
+        "entryTime": "2026-03-06T08:15:00",
+        "exitTime": "2026-03-06T08:45:00",
+        "authorization": "Authorized",
+        "purpose": "Staff Transport",
+        "movement": [
+            "Entry Gate",
+            "Staff Drop-Off",
+            "Exit Gate"
+        ]
+    },
+    {
+        "id": "VEH-009",
+        "plate": "KCE 667K",
+        "driver": "Fatima Omar",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T08:30:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "VIP",
+        "movement": [
+            "VIP Gate",
+            "VIP Parking",
+            "Admin Block"
+        ]
+    },
+    {
+        "id": "VEH-010",
+        "plate": "KDB 998L",
+        "driver": "Unknown",
+        "type": "SUV",
+        "entryTime": "2026-03-06T08:45:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Under Review",
+        "movement": [
+            "Entry Gate",
+            "Holding Area"
+        ]
+    },
+    {
+        "id": "VEH-011",
+        "plate": "KCA 121M",
+        "driver": "Robert Ouma",
+        "type": "Truck",
+        "entryTime": "2026-03-06T09:00:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock",
+            "Warehouse C"
+        ]
+    },
+    {
+        "id": "VEH-012",
+        "plate": "KDE 414N",
+        "driver": "Susan Akinyi",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T09:15:00",
+        "exitTime": "2026-03-06T11:00:00",
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking",
+            "Admin Block",
+            "Visitor Parking",
+            "Exit Gate"
+        ]
+    },
+    {
+        "id": "VEH-013",
+        "plate": "KBY 756P",
+        "driver": "Omar Hassan",
+        "type": "Van",
+        "entryTime": "2026-03-06T09:30:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Maintenance",
+        "movement": [
+            "Entry Gate",
+            "Maintenance Bay",
+            "Production Block"
+        ]
+    },
+    {
+        "id": "VEH-014",
+        "plate": "KCF 299Q",
+        "driver": "Unknown",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T09:45:00",
+        "exitTime": null,
+        "authorization": "Unauthorized",
+        "purpose": "Unknown",
+        "movement": [
+            "VIP Gate Attempt"
+        ]
+    },
+    {
+        "id": "VEH-015",
+        "plate": "KDK 808R",
+        "driver": "Michael Njoroge",
+        "type": "Pickup",
+        "entryTime": "2026-03-06T10:00:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Contractor",
+        "movement": [
+            "Entry Gate",
+            "Contractor Bay"
+        ]
+    },
+    {
+        "id": "VEH-016",
+        "plate": "KAB 632S",
+        "driver": "Elizabeth Wambui",
+        "type": "SUV",
+        "entryTime": "2026-03-06T10:15:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-017",
+        "plate": "KDC 545T",
+        "driver": "Ibrahim Musa",
+        "type": "Truck",
+        "entryTime": "2026-03-06T10:30:00",
+        "exitTime": "2026-03-06T12:00:00",
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock",
+            "Warehouse C",
+            "Exit Gate"
+        ]
+    },
+    {
+        "id": "VEH-018",
+        "plate": "KCG 177U",
+        "driver": "Unknown",
+        "type": "Van",
+        "entryTime": "2026-03-06T10:45:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Under Review",
+        "movement": [
+            "Entry Gate",
+            "Holding Area"
+        ]
+    },
+    {
+        "id": "VEH-019",
+        "plate": "KBX 888V",
+        "driver": "Grace Mutiso",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T11:00:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking",
+            "Production Block"
+        ]
+    },
+    {
+        "id": "VEH-020",
+        "plate": "KDD 222W",
+        "driver": "Joseph Kipkoech",
+        "type": "SUV",
+        "entryTime": "2026-03-06T11:15:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "VIP",
+        "movement": [
+            "VIP Gate",
+            "VIP Parking"
+        ]
+    },
+    {
+        "id": "VEH-021",
+        "plate": "KCH 900X",
+        "driver": "Unknown",
+        "type": "Motorcycle",
+        "entryTime": "2026-03-06T11:30:00",
+        "exitTime": "2026-03-06T11:35:00",
+        "authorization": "Unauthorized",
+        "purpose": "Suspicious",
+        "movement": [
+            "Perimeter Road",
+            "Side Gate Attempt"
+        ]
+    },
+    {
+        "id": "VEH-022",
+        "plate": "KDL 055Y",
+        "driver": "Diana Chebet",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T11:45:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking"
+        ]
+    },
+    {
+        "id": "VEH-023",
+        "plate": "KAC 311Z",
+        "driver": "Samuel Otieno",
+        "type": "Truck",
+        "entryTime": "2026-03-06T12:00:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock"
+        ]
+    },
+    {
+        "id": "VEH-024",
+        "plate": "KCJ 433A",
+        "driver": "Halima Yusuf",
+        "type": "SUV",
+        "entryTime": "2026-03-06T12:15:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-025",
+        "plate": "KDE 766B",
+        "driver": "Unknown",
+        "type": "Van",
+        "entryTime": "2026-03-06T12:30:00",
+        "exitTime": null,
+        "authorization": "Unauthorized",
+        "purpose": "Driver Face Mismatch",
+        "movement": [
+            "Entry Gate",
+            "Holding Area"
+        ]
+    },
+    {
+        "id": "VEH-026",
+        "plate": "KBW 199C",
+        "driver": "Patrick Mutua",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T12:45:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Contractor",
+        "movement": [
+            "Entry Gate",
+            "Contractor Bay",
+            "Warehouse C"
+        ]
+    },
+    {
+        "id": "VEH-027",
+        "plate": "KDM 077D",
+        "driver": "Zipporah Njoki",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T13:00:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-028",
+        "plate": "KCK 644E",
+        "driver": "Yusuf Ahmed",
+        "type": "Pickup",
+        "entryTime": "2026-03-06T13:15:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Maintenance",
+        "movement": [
+            "Entry Gate",
+            "Maintenance Bay"
+        ]
+    },
+    {
+        "id": "VEH-029",
+        "plate": "KDF 500F",
+        "driver": "Unknown",
+        "type": "SUV",
+        "entryTime": "2026-03-06T13:30:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Overstaying",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking"
+        ]
+    },
+    {
+        "id": "VEH-030",
+        "plate": "KAD 282G",
+        "driver": "Ann Wairimu",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T13:45:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking",
+            "Admin Block"
+        ]
+    },
+    {
+        "id": "VEH-031",
+        "plate": "KCL 915H",
+        "driver": "Denis Korir",
+        "type": "Truck",
+        "entryTime": "2026-03-06T06:00:00",
+        "exitTime": "2026-03-06T07:30:00",
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock",
+            "Warehouse C",
+            "Exit Gate"
+        ]
+    },
+    {
+        "id": "VEH-032",
+        "plate": "KDN 388J",
+        "driver": "Catherine Muthoni",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T06:20:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking",
+            "Admin Block"
+        ]
+    },
+    {
+        "id": "VEH-033",
+        "plate": "KBV 711K",
+        "driver": "Stephen Situma",
+        "type": "SUV",
+        "entryTime": "2026-03-06T06:35:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-034",
+        "plate": "KDP 044L",
+        "driver": "Unknown",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T06:50:00",
+        "exitTime": "2026-03-06T07:00:00",
+        "authorization": "Unauthorized",
+        "purpose": "Turned Away",
+        "movement": [
+            "Entry Gate"
+        ]
+    },
+    {
+        "id": "VEH-035",
+        "plate": "KCM 577M",
+        "driver": "Brian Ochieng",
+        "type": "Van",
+        "entryTime": "2026-03-06T07:05:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Contractor",
+        "movement": [
+            "Entry Gate",
+            "Contractor Bay",
+            "Production Block"
+        ]
+    },
+    {
+        "id": "VEH-036",
+        "plate": "KAE 200N",
+        "driver": "Linda Adhiambo",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T07:20:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-037",
+        "plate": "KDQ 833P",
+        "driver": "Rashid Ali",
+        "type": "Pickup",
+        "entryTime": "2026-03-06T07:35:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Maintenance",
+        "movement": [
+            "Entry Gate",
+            "Maintenance Bay",
+            "East Perimeter"
+        ]
+    },
+    {
+        "id": "VEH-038",
+        "plate": "KCN 166Q",
+        "driver": "Joyce Kerubo",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T07:50:00",
+        "exitTime": "2026-03-06T10:30:00",
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking",
+            "Admin Block",
+            "Visitor Parking",
+            "Exit Gate"
+        ]
+    },
+    {
+        "id": "VEH-039",
+        "plate": "KBU 499R",
+        "driver": "Unknown",
+        "type": "SUV",
+        "entryTime": "2026-03-06T08:05:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Route Deviation",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking",
+            "Restricted Zone D Attempt"
+        ]
+    },
+    {
+        "id": "VEH-040",
+        "plate": "KDR 622S",
+        "driver": "Paul Kipchumba",
+        "type": "Truck",
+        "entryTime": "2026-03-06T08:20:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock"
+        ]
+    },
+    {
+        "id": "VEH-041",
+        "plate": "KCO 955T",
+        "driver": "Esther Nyambura",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T08:35:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking",
+            "Production Block"
+        ]
+    },
+    {
+        "id": "VEH-042",
+        "plate": "KAF 088U",
+        "driver": "George Kamau",
+        "type": "SUV",
+        "entryTime": "2026-03-06T08:50:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "VIP",
+        "movement": [
+            "VIP Gate",
+            "VIP Parking",
+            "Admin Block"
+        ]
+    },
+    {
+        "id": "VEH-043",
+        "plate": "KDS 211V",
+        "driver": "Unknown",
+        "type": "Van",
+        "entryTime": "2026-03-06T09:05:00",
+        "exitTime": null,
+        "authorization": "Unauthorized",
+        "purpose": "Unknown",
+        "movement": [
+            "Side Entry Attempt"
+        ]
+    },
+    {
+        "id": "VEH-044",
+        "plate": "KCP 744W",
+        "driver": "Simon Mwangangi",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T09:20:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Contractor",
+        "movement": [
+            "Entry Gate",
+            "Contractor Bay"
+        ]
+    },
+    {
+        "id": "VEH-045",
+        "plate": "KBT 377X",
+        "driver": "Ruth Auma",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T09:35:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking"
+        ]
+    },
+    {
+        "id": "VEH-046",
+        "plate": "KDT 000Y",
+        "driver": "Charles Wekesa",
+        "type": "Truck",
+        "entryTime": "2026-03-06T09:50:00",
+        "exitTime": "2026-03-06T11:30:00",
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock",
+            "Warehouse C",
+            "Exit Gate"
+        ]
+    },
+    {
+        "id": "VEH-047",
+        "plate": "KCQ 533Z",
+        "driver": "Unknown",
+        "type": "Motorcycle",
+        "entryTime": "2026-03-06T10:05:00",
+        "exitTime": "2026-03-06T10:10:00",
+        "authorization": "Unauthorized",
+        "purpose": "Suspicious",
+        "movement": [
+            "Perimeter Road"
+        ]
+    },
+    {
+        "id": "VEH-048",
+        "plate": "KAG 866A",
+        "driver": "Nancy Wangari",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T10:20:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-049",
+        "plate": "KDU 199B",
+        "driver": "David Barasa",
+        "type": "SUV",
+        "entryTime": "2026-03-06T10:35:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking",
+            "Warehouse C"
+        ]
+    },
+    {
+        "id": "VEH-050",
+        "plate": "KCR 322C",
+        "driver": "Unknown",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T10:50:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Overstaying",
+        "movement": [
+            "Visitor Parking"
+        ]
+    },
+    {
+        "id": "VEH-051",
+        "plate": "KBS 655D",
+        "driver": "Janet Chesang",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T11:05:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking",
+            "Admin Block"
+        ]
+    },
+    {
+        "id": "VEH-052",
+        "plate": "KDV 988E",
+        "driver": "Martin Musyoka",
+        "type": "Van",
+        "entryTime": "2026-03-06T11:20:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Maintenance",
+        "movement": [
+            "Entry Gate",
+            "Maintenance Bay"
+        ]
+    },
+    {
+        "id": "VEH-053",
+        "plate": "KCS 111F",
+        "driver": "Unknown",
+        "type": "SUV",
+        "entryTime": "2026-03-06T11:35:00",
+        "exitTime": null,
+        "authorization": "Unauthorized",
+        "purpose": "Driver Face Mismatch",
+        "movement": [
+            "Entry Gate",
+            "Holding Area"
+        ]
+    },
+    {
+        "id": "VEH-054",
+        "plate": "KAH 444G",
+        "driver": "Philip Langat",
+        "type": "Truck",
+        "entryTime": "2026-03-06T11:50:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock",
+            "Warehouse C"
+        ]
+    },
+    {
+        "id": "VEH-055",
+        "plate": "KDW 777H",
+        "driver": "Sarah Jebet",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T12:05:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-056",
+        "plate": "KCT 000J",
+        "driver": "Unknown",
+        "type": "Van",
+        "entryTime": "2026-03-06T12:20:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Route Deviation",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock",
+            "Restricted Zone Attempt"
+        ]
+    },
+    {
+        "id": "VEH-057",
+        "plate": "KBR 333K",
+        "driver": "Thomas Njuguna",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T12:35:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Contractor",
+        "movement": [
+            "Entry Gate",
+            "Contractor Bay"
+        ]
+    },
+    {
+        "id": "VEH-058",
+        "plate": "KDX 666L",
+        "driver": "Lydia Nafula",
+        "type": "SUV",
+        "entryTime": "2026-03-06T12:50:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-059",
+        "plate": "KCU 999M",
+        "driver": "Unknown",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T13:05:00",
+        "exitTime": null,
+        "authorization": "Unauthorized",
+        "purpose": "Unknown",
+        "movement": [
+            "VIP Gate Attempt"
+        ]
+    },
+    {
+        "id": "VEH-060",
+        "plate": "KAJ 222N",
+        "driver": "Anthony Wafula",
+        "type": "Pickup",
+        "entryTime": "2026-03-06T13:20:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Maintenance",
+        "movement": [
+            "Entry Gate",
+            "Maintenance Bay"
+        ]
+    },
+    {
+        "id": "VEH-061",
+        "plate": "KDY 555P",
+        "driver": "Monica Anyango",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T13:35:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking"
+        ]
+    },
+    {
+        "id": "VEH-062",
+        "plate": "KCV 888Q",
+        "driver": "Victor Kipsang",
+        "type": "Truck",
+        "entryTime": "2026-03-06T13:50:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock"
+        ]
+    },
+    {
+        "id": "VEH-063",
+        "plate": "KBQ 111R",
+        "driver": "Unknown",
+        "type": "SUV",
+        "entryTime": "2026-03-06T14:05:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Overstaying",
+        "movement": [
+            "Visitor Parking"
+        ]
+    },
+    {
+        "id": "VEH-064",
+        "plate": "KDZ 444S",
+        "driver": "Rose Wekesa",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T14:20:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-065",
+        "plate": "KCW 777T",
+        "driver": "Edward Kipyegon",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T06:10:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking",
+            "Production Block"
+        ]
+    },
+    {
+        "id": "VEH-066",
+        "plate": "KAK 000U",
+        "driver": "Unknown",
+        "type": "Van",
+        "entryTime": "2026-03-06T06:25:00",
+        "exitTime": "2026-03-06T06:30:00",
+        "authorization": "Unauthorized",
+        "purpose": "Turned Away",
+        "movement": [
+            "Entry Gate"
+        ]
+    },
+    {
+        "id": "VEH-067",
+        "plate": "KEA 333V",
+        "driver": "Alex Rotich",
+        "type": "SUV",
+        "entryTime": "2026-03-06T06:40:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "VIP",
+        "movement": [
+            "VIP Gate",
+            "VIP Parking"
+        ]
+    },
+    {
+        "id": "VEH-068",
+        "plate": "KCX 666W",
+        "driver": "Eunice Jepchirchir",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T06:55:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-069",
+        "plate": "KBP 999X",
+        "driver": "Unknown",
+        "type": "Motorcycle",
+        "entryTime": "2026-03-06T07:10:00",
+        "exitTime": "2026-03-06T07:20:00",
+        "authorization": "Unauthorized",
+        "purpose": "Suspicious",
+        "movement": [
+            "Perimeter Road",
+            "Side Gate"
+        ]
+    },
+    {
+        "id": "VEH-070",
+        "plate": "KEB 222Y",
+        "driver": "Mercy Chelimo",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T07:25:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking",
+            "Admin Block"
+        ]
+    },
+    {
+        "id": "VEH-071",
+        "plate": "KCY 555Z",
+        "driver": "Francis Omondi",
+        "type": "Truck",
+        "entryTime": "2026-03-06T07:40:00",
+        "exitTime": "2026-03-06T09:15:00",
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock",
+            "Warehouse C",
+            "Exit Gate"
+        ]
+    },
+    {
+        "id": "VEH-072",
+        "plate": "KAL 888A",
+        "driver": "Unknown",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T07:55:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Driver Face Mismatch",
+        "movement": [
+            "Entry Gate",
+            "Holding Area"
+        ]
+    },
+    {
+        "id": "VEH-073",
+        "plate": "KEC 111B",
+        "driver": "Kevin Kimeli",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T08:10:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-074",
+        "plate": "KCZ 444C",
+        "driver": "Beatrice Achieng",
+        "type": "SUV",
+        "entryTime": "2026-03-06T08:25:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking",
+            "Warehouse C"
+        ]
+    },
+    {
+        "id": "VEH-075",
+        "plate": "KBO 777D",
+        "driver": "Unknown",
+        "type": "Van",
+        "entryTime": "2026-03-06T08:40:00",
+        "exitTime": null,
+        "authorization": "Unauthorized",
+        "purpose": "Unknown",
+        "movement": [
+            "Side Entry Attempt"
+        ]
+    },
+    {
+        "id": "VEH-076",
+        "plate": "KED 000E",
+        "driver": "William Cheruiyot",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T08:55:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Contractor",
+        "movement": [
+            "Entry Gate",
+            "Contractor Bay"
+        ]
+    },
+    {
+        "id": "VEH-077",
+        "plate": "KDA 333F",
+        "driver": "Margaret Wambua",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T09:10:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking"
+        ]
+    },
+    {
+        "id": "VEH-078",
+        "plate": "KBN 666G",
+        "driver": "Ronald Kosgei",
+        "type": "Pickup",
+        "entryTime": "2026-03-06T09:25:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Maintenance",
+        "movement": [
+            "Entry Gate",
+            "Maintenance Bay",
+            "East Perimeter"
+        ]
+    },
+    {
+        "id": "VEH-079",
+        "plate": "KEE 999H",
+        "driver": "Unknown",
+        "type": "SUV",
+        "entryTime": "2026-03-06T09:40:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Overstaying",
+        "movement": [
+            "Visitor Parking"
+        ]
+    },
+    {
+        "id": "VEH-080",
+        "plate": "KDB 222J",
+        "driver": "Consolata Mwikali",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T09:55:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-081",
+        "plate": "KBM 555K",
+        "driver": "Harrison Wanyama",
+        "type": "Truck",
+        "entryTime": "2026-03-06T10:10:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock"
+        ]
+    },
+    {
+        "id": "VEH-082",
+        "plate": "KEF 888L",
+        "driver": "Unknown",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T10:25:00",
+        "exitTime": null,
+        "authorization": "Unauthorized",
+        "purpose": "Unknown",
+        "movement": [
+            "Entry Gate",
+            "Holding Area"
+        ]
+    },
+    {
+        "id": "VEH-083",
+        "plate": "KDC 111M",
+        "driver": "Justina Moraa",
+        "type": "SUV",
+        "entryTime": "2026-03-06T10:40:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-084",
+        "plate": "KBL 444N",
+        "driver": "Nicholas Boit",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T10:55:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking",
+            "Admin Block"
+        ]
+    },
+    {
+        "id": "VEH-085",
+        "plate": "KEG 777P",
+        "driver": "Unknown",
+        "type": "Van",
+        "entryTime": "2026-03-06T11:10:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Route Deviation",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock",
+            "Production Block Attempt"
+        ]
+    },
+    {
+        "id": "VEH-086",
+        "plate": "KDD 000Q",
+        "driver": "Irene Chepkorir",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T11:25:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-087",
+        "plate": "KBK 333R",
+        "driver": "Joshua Mulwa",
+        "type": "Pickup",
+        "entryTime": "2026-03-06T11:40:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Contractor",
+        "movement": [
+            "Entry Gate",
+            "Contractor Bay"
+        ]
+    },
+    {
+        "id": "VEH-088",
+        "plate": "KEH 666S",
+        "driver": "Unknown",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T11:55:00",
+        "exitTime": null,
+        "authorization": "Unauthorized",
+        "purpose": "Suspicious",
+        "movement": [
+            "Perimeter Road"
+        ]
+    },
+    {
+        "id": "VEH-089",
+        "plate": "KDE 999T",
+        "driver": "Priscilla Njambi",
+        "type": "SUV",
+        "entryTime": "2026-03-06T12:10:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "VIP",
+        "movement": [
+            "VIP Gate",
+            "VIP Parking"
+        ]
+    },
+    {
+        "id": "VEH-090",
+        "plate": "KBJ 222U",
+        "driver": "Kenneth Tanui",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T12:25:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-091",
+        "plate": "KEJ 555V",
+        "driver": "Unknown",
+        "type": "Van",
+        "entryTime": "2026-03-06T12:40:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Overstaying",
+        "movement": [
+            "Contractor Bay"
+        ]
+    },
+    {
+        "id": "VEH-092",
+        "plate": "KDF 888W",
+        "driver": "Agnes Nyaundi",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T12:55:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Visitor",
+        "movement": [
+            "Entry Gate",
+            "Visitor Parking"
+        ]
+    },
+    {
+        "id": "VEH-093",
+        "plate": "KBI 111X",
+        "driver": "Richard Kiplangat",
+        "type": "Truck",
+        "entryTime": "2026-03-06T13:10:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Delivery",
+        "movement": [
+            "Entry Gate",
+            "Loading Dock",
+            "Warehouse C"
+        ]
+    },
+    {
+        "id": "VEH-094",
+        "plate": "KEK 444Y",
+        "driver": "Unknown",
+        "type": "SUV",
+        "entryTime": "2026-03-06T13:25:00",
+        "exitTime": null,
+        "authorization": "Unauthorized",
+        "purpose": "Unknown",
+        "movement": [
+            "Side Entry Attempt"
+        ]
+    },
+    {
+        "id": "VEH-095",
+        "plate": "KDG 777Z",
+        "driver": "Winnie Chemtai",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T13:40:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-096",
+        "plate": "KBH 000A",
+        "driver": "Felix Odhiambo",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T13:55:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Contractor",
+        "movement": [
+            "Entry Gate",
+            "Contractor Bay",
+            "Production Block"
+        ]
+    },
+    {
+        "id": "VEH-097",
+        "plate": "KEL 333B",
+        "driver": "Unknown",
+        "type": "Van",
+        "entryTime": "2026-03-06T14:10:00",
+        "exitTime": null,
+        "authorization": "Flagged",
+        "purpose": "Driver Face Mismatch",
+        "movement": [
+            "Entry Gate",
+            "Holding Area"
+        ]
+    },
+    {
+        "id": "VEH-098",
+        "plate": "KDH 666C",
+        "driver": "Josephine Mutheu",
+        "type": "SUV",
+        "entryTime": "2026-03-06T14:25:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "VIP",
+        "movement": [
+            "VIP Gate",
+            "VIP Parking",
+            "Admin Block"
+        ]
+    },
+    {
+        "id": "VEH-099",
+        "plate": "KBG 999D",
+        "driver": "Timothy Kiptanui",
+        "type": "Sedan",
+        "entryTime": "2026-03-06T14:35:00",
+        "exitTime": null,
+        "authorization": "Authorized",
+        "purpose": "Staff",
+        "movement": [
+            "Entry Gate",
+            "Staff Parking"
+        ]
+    },
+    {
+        "id": "VEH-100",
+        "plate": "KEM 222E",
+        "driver": "Unknown",
+        "type": "Truck",
+        "entryTime": "2026-03-06T14:45:00",
+        "exitTime": null,
+        "authorization": "Unauthorized",
+        "purpose": "Unknown",
+        "movement": [
+            "Entry Gate Attempt"
+        ]
+    }
+]

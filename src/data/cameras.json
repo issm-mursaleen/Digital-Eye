@@ -1,0 +1,82 @@
+[
+    {
+        "id": "CAM-001",
+        "name": "Main Gate Entrance",
+        "location": "North Gate",
+        "status": "online",
+        "video": "/videos/Cameras/Gate_surveillance video.mp4",
+        "zone": "Entry Zone A"
+    },
+    {
+        "id": "CAM-002",
+        "name": "Perimeter Fence Line",
+        "location": "East Perimeter",
+        "status": "online",
+        "video": "/videos/Cameras/Guard1.mp4",
+        "zone": "Perimeter Zone B"
+    },
+    {
+        "id": "CAM-003",
+        "name": "Industrial Warehouse",
+        "location": "Warehouse Block C",
+        "status": "online",
+        "video": "/videos/Cameras/Forklift in Warehoues.mp4",
+        "zone": "Industrial Zone"
+    },
+    {
+        "id": "CAM-004",
+        "name": "Parking Area",
+        "location": "South Parking",
+        "status": "online",
+        "video": "/videos/Cameras/car inside secure perimeter.mp4",
+        "zone": "Vehicle Zone"
+    },
+    {
+        "id": "CAM-005",
+        "name": "Production Facility",
+        "location": "Production Block A",
+        "status": "online",
+        "video": "/videos/Cameras/Warehouse Cam 2.mp4",
+        "zone": "Production Zone"
+    },
+    {
+        "id": "CAM-006",
+        "name": "Restricted Compound",
+        "location": "Restricted Area D",
+        "status": "online",
+        "video": "/videos/Cameras/guard2.mp4",
+        "zone": "Restricted Zone"
+    },
+    {
+        "id": "CAM-007",
+        "name": "Loading Dock",
+        "location": "West Loading Bay",
+        "status": "offline",
+        "video": "/videos/Cameras/Warehouse Cam 2.mp4",
+        "zone": "Logistics Zone"
+    },
+    {
+        "id": "CAM-008",
+        "name": "Admin Building",
+        "location": "HQ Administration",
+        "status": "online",
+        "video": "/videos/Cameras/Guard1.mp4",
+        "zone": "Admin Zone"
+    },
+    {
+        "id": "CAM-009",
+        "name": "VIP Access Lane",
+        "location": "North VIP Gate",
+        "status": "online",
+        "video": "/videos/Cameras/Gate_surveillance video.mp4",
+        "zone": "VIP Zone"
+    },
+    {
+        "id": "CAM-010",
+        "name": "Emergency Exit",
+        "location": "South Emergency Gate",
+        "status": "maintenance",
+        "video": "/videos/Cameras/guard2.mp4",
+        "zone": "Emergency Zone"
+    }
+]
